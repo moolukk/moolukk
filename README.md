@@ -23,4 +23,4 @@
 
 ### Essay
 
-- [能力该收进容器，而不是把你踢出去 — Why capabilities belong inside a single vessel](https://rengu-deploy.vercel.app/#essay)
+- [把能力留在原地，别把我送去下一个 App — Why capabilities belong inside a single vessel](https://rengu-deploy.vercel.app/#essay)
