@@ -23,4 +23,4 @@
 
 ### Essay
 
-- [把能力留在原地，别把我送去下一个 App — Why capabilities belong inside a single vessel](https://rengu-deploy.vercel.app/#essay)
+- [活在原地 — Why capabilities shouldn't parade their UI](https://rengu-deploy.vercel.app/#essay)
